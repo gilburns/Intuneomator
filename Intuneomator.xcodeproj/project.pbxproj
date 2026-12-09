@@ -45,120 +45,6 @@
 		1BB0472B2D8A406A004B6F3E /* entra-app-setup.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "entra-app-setup.md"; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 
-/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
-		1B0194AC2DFDBB3400FE32C6 /* Exceptions for "IntuneomatorService" folder in "IntuneomatorService" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				AzureStorageRequests/AzureStorageExample.swift,
-				Examples/StatusNotificationExample.swift,
-			);
-			target = 1BB046652D81324E004B6F3E /* IntuneomatorService */;
-		};
-		1B0194B12DFE2CE900FE32C6 /* Exceptions for "IntuneomatorService" folder in "Intuneomator" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Utilities/FolderScanner.swift,
-			);
-			target = 1BB0464F2D81321F004B6F3E /* Intuneomator */;
-		};
-		1B0198472E047D2300FE32C6 /* Exceptions for "Intuneomator" folder in "Intuneomator" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Info.plist,
-			);
-			target = 1BB0464F2D81321F004B6F3E /* Intuneomator */;
-		};
-		1B4FFF092DFA6BDD00A1DC34 /* Exceptions for "LaunchDaemon" folder in "Intuneomator" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				com.gilburns.intuneomator.automation.plist,
-				com.gilburns.intuneomator.cachecleaner.plist,
-				com.gilburns.intuneomator.labelupdater.plist,
-				com.gilburns.intuneomator.ondemand.plist,
-				com.gilburns.intuneomator.service.plist,
-			);
-			target = 1BB0464F2D81321F004B6F3E /* Intuneomator */;
-		};
-		1B9DD8A42DDE1907005ECE05 /* Exceptions for "SharedCode" folder in "IntuneomatorUpdater" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				ConfigManager.swift,
-				CVEFetcher.swift,
-				CVEFetcherError.swift,
-				Extensions.swift,
-				Logging.swift,
-				LogManagerUtil.swift,
-				ScriptLibraryManager.swift,
-			);
-			target = 1B9DD88C2DDD759C005ECE05 /* IntuneomatorUpdater */;
-		};
-		1B9DDA432DE9F0A3005ECE05 /* Exceptions for "Constants" folder in "IntuneomatorService" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Constants.swift,
-				"Constants+AppConstants.swift",
-				"Constants+AppInfo.swift",
-				"Constants+CertificateInfo.swift",
-				"Constants+CVEFetcher.swift",
-				"Constants+DetectedApp.swift",
-				"Constants+IntuneServiceError.swift",
-				"Constants+LabelInfo.swift",
-				"Constants+Metadata.swift",
-				"Constants+PlistData.swift",
-				"Constants+ProcessedAppResults.swift",
-				"Constants+ScheduledReports.swift",
-				"Constants+Settings.swift",
-			);
-			target = 1BB046652D81324E004B6F3E /* IntuneomatorService */;
-		};
-		1B9DDA442DE9F0A3005ECE05 /* Exceptions for "Constants" folder in "IntuneomatorUpdater" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				Constants.swift,
-				"Constants+AppConstants.swift",
-				"Constants+CVEFetcher.swift",
-			);
-			target = 1B9DD88C2DDD759C005ECE05 /* IntuneomatorUpdater */;
-		};
-		1BB046722D822B48004B6F3E /* Exceptions for "SharedCode" folder in "IntuneomatorService" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				"App Dmg Pkg/AdobeCCPkgCreator.swift",
-				"App Dmg Pkg/AppInspector.swift",
-				"App Dmg Pkg/CLIAppPkgCreator.swift",
-				"App Dmg Pkg/DMGCreator.swift",
-				"App Dmg Pkg/PKGCreator.swift",
-				"App Dmg Pkg/PKGCreatorUniversal.swift",
-				"App Dmg Pkg/PkgInspector.swift",
-				"App Dmg Pkg/SignatureInspector.swift",
-				AutomationCheck.swift,
-				ConfigManager.swift,
-				CVEFetcher.swift,
-				CVEFetcherError.swift,
-				Extensions.swift,
-				FileFolderManagerUtil.swift,
-				InstallomatorLabels.swift,
-				Logging.swift,
-				LogManagerUtil.swift,
-				ReportRegistry.swift,
-				ScriptLibraryManager.swift,
-				Weekday.swift,
-				XPCServiceProtocol.swift,
-			);
-			target = 1BB046652D81324E004B6F3E /* IntuneomatorService */;
-		};
-		1BCDDC432DF10614004F7C25 /* Exceptions for "IntuneomatorService" folder in "IntuneomatorUpdater" target */ = {
-			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
-			membershipExceptions = (
-				TeamsNotifier/TeamsNotifier.swift,
-				"TeamsNotifier/TeamsNotifier+NotifyUpdate.swift",
-				"TeamsNotifier/TeamsNotifier+NotifyUpdateAvailable.swift",
-				Utilities/VersionInfo.swift,
-			);
-			target = 1B9DD88C2DDD759C005ECE05 /* IntuneomatorUpdater */;
-		};
-/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
-
 /* Begin PBXFileSystemSynchronizedRootGroup section */
 		1B0194BA2DFF142300FE32C6 /* Scripts */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
@@ -177,45 +63,26 @@
 		};
 		1B9DDA392DE9F085005ECE05 /* Constants */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				1B9DDA432DE9F0A3005ECE05 /* Exceptions for "Constants" folder in "IntuneomatorService" target */,
-				1B9DDA442DE9F0A3005ECE05 /* Exceptions for "Constants" folder in "IntuneomatorUpdater" target */,
-			);
 			path = Constants;
 			sourceTree = "<group>";
 		};
 		1BB046522D81321F004B6F3E /* Intuneomator */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				1B0198472E047D2300FE32C6 /* Exceptions for "Intuneomator" folder in "Intuneomator" target */,
-			);
 			path = Intuneomator;
 			sourceTree = "<group>";
 		};
 		1BB0466D2D822AFF004B6F3E /* SharedCode */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				1BB046722D822B48004B6F3E /* Exceptions for "SharedCode" folder in "IntuneomatorService" target */,
-				1B9DD8A42DDE1907005ECE05 /* Exceptions for "SharedCode" folder in "IntuneomatorUpdater" target */,
-			);
 			path = SharedCode;
 			sourceTree = "<group>";
 		};
 		1BB046AC2D872F90004B6F3E /* LaunchDaemon */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				1B4FFF092DFA6BDD00A1DC34 /* Exceptions for "LaunchDaemon" folder in "Intuneomator" target */,
-			);
 			path = LaunchDaemon;
 			sourceTree = "<group>";
 		};
 		1BCDDB402DF10206004F7C25 /* IntuneomatorService */ = {
 			isa = PBXFileSystemSynchronizedRootGroup;
-			exceptions = (
-				1B0194B12DFE2CE900FE32C6 /* Exceptions for "IntuneomatorService" folder in "Intuneomator" target */,
-				1B0194AC2DFDBB3400FE32C6 /* Exceptions for "IntuneomatorService" folder in "IntuneomatorService" target */,
-				1BCDDC432DF10614004F7C25 /* Exceptions for "IntuneomatorService" folder in "IntuneomatorUpdater" target */,
-			);
 			path = IntuneomatorService;
 			sourceTree = "<group>";
 		};
