@@ -12,7 +12,7 @@ struct VersionInfo {
     
     // MARK: - Version Constants (Update when preparing a release)
     private static let DAEMON_VERSION = "1.0.4"
-    private static let DAEMON_BUILD = "824"
+    private static let DAEMON_BUILD = "1210"
     
     /// Gets the current daemon version information
     /// - Returns: Tuple containing version and build strings
