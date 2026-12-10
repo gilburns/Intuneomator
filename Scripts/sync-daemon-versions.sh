@@ -33,7 +33,7 @@ else
 fi
 
 CONFIG_FILE="$PROJECT_ROOT/Config.xcconfig"
-VERSION_INFO_FILE="$PROJECT_ROOT/IntuneomatorService/Utilities/VersionInfo.swift"
+VERSION_INFO_FILE="$PROJECT_ROOT/SharedCode/VersionInfo.swift"
 
 echo -e "${YELLOW}🔄 Syncing version constants to VersionInfo.swift from Config.xcconfig...${NC}"
 
